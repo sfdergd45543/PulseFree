@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pulsefree",
+  "version": "${version}",
+  "name": "PulseFree",
+  "description": "A free, original client-side visual HUD framework inspired by modern PvP visual mods.",
+  "authors": ["PulseFree"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.pulsefree.PulseFreeClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
